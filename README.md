@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="images/banner.svg" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_Pivot-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/DAX-0b1030?style=for-the-badge&logo=powerbi&logoColor=7b61ff" />
+  <img src="https://img.shields.io/badge/Data_Model-0b1030?style=for-the-badge&logo=databricks&logoColor=ff2bd6" />
+</p>
+
 # Business Performance Dashboard: Excel Power Pivot and DAX
 
 A sales and profitability dashboard built on a **star-schema data model** in Excel Power Pivot. Four related tables (Sales, Customers, Products and Stores) feed DAX measures for sales, cost, profit and margin. A slicer filters every KPI and chart at once.
