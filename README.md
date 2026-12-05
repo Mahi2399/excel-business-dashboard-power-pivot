@@ -4,8 +4,12 @@ A sales and profitability dashboard built on a **star-schema data model** in Exc
 
 > Module 6 assignment for the **AI Native Data Analytics** course at [OSTAD](https://ostad.app/en) (Batch 21).
 
+![Business Dashboard](images/dashboard.png)
+
+<details><summary>Sales by product and region (chart of the PivotTable results)</summary>
+
 ![Results summary](images/results-summary.png)
-<sub>Chart generated from the workbook's PivotTable results. Open the workbook in Excel to use the interactive dashboard.</sub>
+</details>
 
 ## Key results
 
